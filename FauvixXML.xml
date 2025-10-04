@@ -1,0 +1,118 @@
+
+<amazon>
+
+  <!-- Distribuidores -->
+  <distribuidores>
+    <distribuidor cif="">
+      <nombredistribuidor></nombredistribuidor>
+      <telefonodistribuidor></telefonodistribuidor>
+      <correodistribuidor></correodistribuidor>
+      <direcciondistribuidor>
+        <calledistribuidor></calledistribuidor>
+        <codigopostaldistribuidor></codigopostaldistribuidor>
+        <municipiodistribuidor></municipiodistribuidor>
+        <ciudaddistribuidor></ciudaddistribuidor>
+      </direcciondistribuidor>
+      <fecharegistrodistribuidor></fecharegistrodistribuidor>
+      <contraseñadistribuidor></contraseñadistribuidor>
+    </distribuidor>
+  </distribuidores>
+
+  <!-- Productos -->
+  <productos>
+    <producto referencia="" cif=" "> 
+      <idcategoria></idcategoria>
+      <nombreproducto></nombreproducto>
+      <descripcionproducto></descripcionproducto>
+      <precioproducto></precioproducto>
+      <stockproducto></stockproducto>
+      <imagenproducto></imagenproducto>
+    </producto>
+  </productos>
+
+  <!-- Pedidos -->
+  <pedidos>
+    <pedido idpedido="" cif="" referencia="" estado="">
+      <idusuario></idusuario>
+      <estadopedido></estadopedido>
+      <cantidad></cantidad>
+      <precioproducto></precioproducto>
+      <preciopedido></preciopedido>
+    </pedido>
+  </pedidos>
+  
+  <!-- Ejemplos -->
+  
+  <!-- Distribuidores -->
+  <distribuidores>
+    <distribuidor cif="D001">
+      <nombredistribuidor>Distribuidor Uno</nombredistribuidor>
+      <telefonodistribuidor>+34123456789</telefonodistribuidor>
+      <correodistribuidor>uno@distrib.com</correodistribuidor>
+      <direcciondistribuidor>
+        <calledistribuidor>Calle Mayor 1</calledistribuidor>
+        <codigopostaldistribuidor>28001</codigopostaldistribuidor>
+        <municipiodistribuidor>Madrid</municipiodistribuidor>
+        <ciudaddistribuidor>Madrid</ciudaddistribuidor>
+      </direcciondistribuidor>
+      <fecharegistrodistribuidor>2025-01-01</fecharegistrodistribuidor>
+      <contraseñadistribuidor>pass123</contraseñadistribuidor>
+    </distribuidor>
+
+    <distribuidor cif="D002">
+      <nombredistribuidor>Distribuidor Dos</nombredistribuidor>
+      <telefonodistribuidor>+34987654321</telefonodistribuidor>
+      <correodistribuidor>dos@distrib.com</correodistribuidor>
+      <direcciondistribuidor>
+        <calledistribuidor>Calle Secundaria 2</calledistribuidor>
+        <codigopostaldistribuidor>08001</codigopostaldistribuidor>
+        <municipiodistribuidor>Barcelona</municipiodistribuidor>
+        <ciudaddistribuidor>Barcelona</ciudaddistribuidor>
+      </direcciondistribuidor>
+      <fecharegistrodistribuidor>2025-02-01</fecharegistrodistribuidor>
+      <contraseñadistribuidor>pass456</contraseñadistribuidor>
+    </distribuidor>
+  </distribuidores>
+
+  <!-- Productos -->
+  <productos>
+    <producto referencia="P001" cif="D001">
+      <idcategoria>C101</idcategoria>
+      <nombreproducto>Teclado Mecánico</nombreproducto>
+      <descripcionproducto>Teclado mecánico RGB</descripcionproducto>
+      <precioproducto>45.50</precioproducto>
+      <stockproducto>100</stockproducto>
+      <imagenproducto>teclado.jpg</imagenproducto>
+    </producto>
+
+    <producto referencia="P002" cif="D002">
+      <idcategoria>C102</idcategoria>
+      <nombreproducto>Ratón Inalámbrico</nombreproducto>
+      <descripcionproducto>Ratón ergonómico inalámbrico</descripcionproducto>
+      <precioproducto>25.99</precioproducto>
+      <stockproducto>200</stockproducto>
+      <imagenproducto>raton.jpg</imagenproducto>
+    </producto>
+  </productos>
+
+  <!-- Pedidos -->
+  <pedidos>
+    <pedido idpedido="O001" cif="D001" referencia="P001" estado="pendiente">
+      <idusuario>U001</idusuario>
+      <estadopedido>pendiente</estadopedido>
+      <cantidad>2</cantidad>
+      <precioproducto>45.50</precioproducto>
+      <preciopedido>91.00</preciopedido>
+    </pedido>
+
+    <pedido idpedido="O002" cif="D002" referencia="P002" estado="enviado">
+      <idusuario>U002</idusuario>
+      <estadopedido>enviado</estadopedido>
+      <cantidad>1</cantidad>
+      <precioproducto>25.99</precioproducto>
+      <preciopedido>25.99</preciopedido>
+    </pedido>
+  </pedidos>
+
+</amazon>
+

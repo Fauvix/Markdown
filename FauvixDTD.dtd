@@ -1,0 +1,59 @@
+<!DOCTYPE amazon [
+
+  <!-- Elementos complejos -->
+
+  <!ELEMENT amazon (distribuidores, productos, pedidos)>
+
+  <!-- Distribuidores -->
+  <!ELEMENT distribuidores (distribuidor+)>
+  <!ELEMENT distribuidor (cif, nombredistribuidor, telefonodistribuidor, correodistribuidor, direcciondistribuidor, fecharegistrodistribuidor, contraseñadistribuidor)>
+  <!ELEMENT direcciondistribuidor (calledistribuidor, codigopostaldistribuidor, municipiodistribuidor, ciudaddistribuidor)>
+
+  <!-- Productos -->
+  <!ELEMENT productos (producto+)>
+  <!ELEMENT producto (referencia, idcategoria, nombreproducto, descripcionproducto, precioproducto, stockproducto, imagenproducto)>
+
+  <!-- Pedidos -->
+  <!ELEMENT pedidos (pedido+)>
+  <!ELEMENT pedido (idpedido, idusuario, cif, estadopedido, referencia, cantidad, precioproducto, preciopedido)>
+
+
+  <!-- Elementos atómicos (#PCDATA) -->
+
+  <!ELEMENT cif (#PCDATA)>
+  <!ELEMENT nombredistribuidor (#PCDATA)>
+  <!ELEMENT telefonodistribuidor (#PCDATA)>
+  <!ELEMENT correodistribuidor (#PCDATA)>
+  <!ELEMENT fecharegistrodistribuidor (#PCDATA)>
+  <!ELEMENT contraseñadistribuidor (#PCDATA)>
+  <!ELEMENT calledistribuidor (#PCDATA)>
+  <!ELEMENT codigopostaldistribuidor (#PCDATA)>
+  <!ELEMENT municipiodistribuidor (#PCDATA)>
+  <!ELEMENT ciudaddistribuidor (#PCDATA)>
+
+  <!ELEMENT referencia (#PCDATA)>
+  <!ELEMENT idcategoria (#PCDATA)>
+  <!ELEMENT nombreproducto (#PCDATA)>
+  <!ELEMENT descripcionproducto (#PCDATA)>
+  <!ELEMENT precioproducto (#PCDATA)>
+  <!ELEMENT stockproducto (#PCDATA)>
+  <!ELEMENT imagenproducto (#PCDATA)>
+
+  <!ELEMENT idpedido (#PCDATA)>
+  <!ELEMENT idusuario (#PCDATA)>
+  <!ELEMENT estadopedido (#PCDATA)>
+  <!ELEMENT cantidad (#PCDATA)>
+  <!ELEMENT preciopedido (#PCDATA)>
+
+
+  <!-- Atributos -->
+
+  <!ATTLIST distribuidor cif ID #REQUIRED>
+  <!ATTLIST producto referencia ID #REQUIRED>
+  <!ATTLIST producto cif ID #REQUIRED>
+  <!ATTLIST pedido idpedido ID #REQUIRED>
+  <!ATTLIST pedido cif IDREF #REQUIRED>
+  <!ATTLIST pedido referencia IDREFS #REQUIRED>
+  <!ATTLIST pedido estado (pendiente | enviado | entregado) "pendiente">
+  <!ATTLIST pedido observaciones CDATA #IMPLIED>
+]>
